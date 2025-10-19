@@ -1,0 +1,4 @@
+repository "DiegoDiazParga 2025-10-17_12-29-17/DiegoDiazParga@1375860174820@cloud"
+  path "/"
+    br "/main"
+    co "/main"
